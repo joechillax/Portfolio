@@ -1,7 +1,7 @@
 # Animated banners
 ### Collection 01  ·  [@joechillax](https://github.com/joechillax)
 
-Twenty looping fan banners. Select a banner to see the full-size animation.
+Twenty-one looping fan banners. Select a banner to see the full-size animation.
 
 [After dark](#after-dark)  ·  [Fire and gold](#fire-and-gold)  ·  [Lisa Oriana](#lisa-oriana)  ·  [Credits and permissions](COPYRIGHT.md)
 
@@ -22,6 +22,10 @@ Twenty looping fan banners. Select a banner to see the full-size animation.
 #### Ken Kaneki
 
 [![Ken Kaneki animated banner](banners/08-Kaneki.gif)](banners/08-Kaneki.gif)
+
+#### Ken Kaneki · Unmasked
+
+[![Ken Kaneki unmasked animated banner](banners/Ken-Unmasked.gif)](banners/Ken-Unmasked.gif)
 
 #### Itachi Uchiha
 
@@ -75,9 +79,9 @@ Twenty looping fan banners. Select a banner to see the full-size animation.
 
 [![Misaki Okusawa · Camera animated banner](banners/Misaki-Okusawa.gif)](banners/Misaki-Okusawa.gif)
 
-#### Tomoe Udagawa · Drums
+#### Tomoe Udagawa · Onstage
 
-[![Tomoe Udagawa · Drums animated banner](banners/Tomoe-Udagawa.gif)](banners/Tomoe-Udagawa.gif)
+[![Tomoe Udagawa · Onstage animated banner](banners/Tomoe-Udagawa.gif)](banners/Tomoe-Udagawa.gif)
 
 #### Tomori Takamatsu · Feather
 
